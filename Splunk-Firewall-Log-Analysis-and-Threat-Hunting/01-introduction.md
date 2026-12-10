@@ -1,15 +1,19 @@
 # About this project
 
-I built this lab to practise investigating firewall logs in Splunk the way a SOC analyst would, starting with log validation, establishing a traffic baseline and investigating suspicious activity.
+In this project, I analysed firewall logs using Splunk Enterprise. While checking the overall traffic, I noticed an unusual increase in network activity on 20 November 2026.
 
-| Finding | Summary |
-| --- | --- |
-| Data quality | 1,562 events; no exact duplicates |
-| Traffic anomaly | Unusual increase on 20 November 2026 |
-| Suspicious source (`185.243.115.20`) | 256 blocked TCP events targeting 256 distinct ports on one internal IP |
-| Triage | Suspected automated port scanning; provisional low severity |
+I started investigating the blocked traffic and found that a single external IP address was responsible for most of the blocked events. I then checked the destination IP, destination ports, traffic frequency and IP reputation.
 
+Based on my findings, I identified possible automated TCP port scanning and classified the activity as a true positive for scanning behaviour with provisional low severity.
 
----
-
-[Back to project overview](README.md)
+| **Finding** | **Observation** |
+|---|---|
+| Total Events | 1,562 |
+| Duplicate Events | 0 |
+| Traffic Anomaly | 20 November 2026 |
+| Suspicious Events | 256 blocked TCP events |
+| Destination Ports | 256 unique ports |
+| Suspicious Activity | Possible automated TCP port scanning |
+| Classification | True Positive for scanning behaviour |
+| Severity | Low (provisional) |
+| Recommendation | Documentation and continued monitoring |
