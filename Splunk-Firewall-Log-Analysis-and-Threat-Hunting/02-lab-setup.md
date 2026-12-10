@@ -1,17 +1,13 @@
-# Lab setup
+# Lab Setup
 
-| Detail | Value |
-| --- | --- |
-| Tool | Splunk Enterprise |
+| **Detail** | **Value** |
+|---|---|
+| SIEM Tool | Splunk Enterprise |
 | Index | `thc_firewall` |
-| Log file | `thc_firewall.ndjson` |
+| Log File | `thc_firewall.ndjson` |
 | Sourcetype | `_json` |
 | Firewall | `thc-fw01` |
-| Time range | All time (16–22 November 2026) |
+| Search Time Range | All time |
+| Log Period | 16–22 November 2026 |
 
-*(Note: This was an offline lab using saved firewall logs, not a live production incident.)*
-
-
----
-
-[Back to project overview](README.md)
+*Note: I used an existing firewall log dataset for this lab. The investigation was not performed in a live production environment.*
