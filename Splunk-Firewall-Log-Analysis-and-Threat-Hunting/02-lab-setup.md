@@ -3,6 +3,9 @@
 | **Detail** | **Value** |
 |---|---|
 | SIEM Tool | Splunk Enterprise |
+| Query Language | Splunk SPL |
+| Threat Intelligence Tools | VirusTotal, AbuseIPDB |
+| Framework | MITRE ATT&CK |
 | Index | `thc_firewall` |
 | Log File | `thc_firewall.ndjson` |
 | Sourcetype | `_json` |
@@ -10,4 +13,4 @@
 | Search Time Range | All time |
 | Log Period | 16–22 November 2026 |
 
-*Note: I used an existing firewall log dataset for this lab. The investigation was not performed in a live production environment.*
+*Note: This lab was performed using an existing firewall log dataset, not a live production environment.*
